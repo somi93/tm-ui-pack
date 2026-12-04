@@ -707,12 +707,12 @@
   "few": "{main} gola",
   "other": "{main} golova"
  },
- "{marks} matches": {
+ "{marks} hits": {
   "one": "{marks} pogodak",
   "few": "{marks} pogotka",
   "other": "{marks} pogodaka"
  },
- "{marks} matches in this chapter": {
+ "{marks} hits in this chapter": {
   "one": "{marks} pogodak u ovom poglavlju",
   "few": "{marks} pogotka u ovom poglavlju",
   "other": "{marks} pogodaka u ovom poglavlju"
@@ -1115,7 +1115,7 @@
  "{winPct}% wins": "{winPct}% pobeda",
  "{words} words · {length} chars": "reči: {words} · znakova: {length}",
  "{x} TI": "{x} TI",
- "{y}: {p} matches · {w}W {d}D {l}L · {gf}:{ga}": "{y}: utakmica {p} · {w}P {d}N {l}I · {gf}:{ga}",
+ "{y}: {p} matches": "{y}: utakmica {p}",
  "{y}: no matches": "{y}: bez utakmica",
  "{zeroShown} nations without points in the last 5 seasons share the last place.": {
   "one": "{zeroShown} reprezentacija bez bodova u poslednjih 5 sezona deli poslednje mesto.",
@@ -2861,7 +2861,7 @@
  "League transfers": "Transferi lige",
  "leaves": "odlazi",
  "leaves the club right away and you get nothing for him. This can't be undone.": "odmah napušta klub i za njega ne dobijaš ništa. Ovo se ne može poništiti.",
- "Left": "Preost.",
+ "Left": "Levo",
  "left · avg opponent": "preostalo · prosečan protivnik",
  "Left flank": "Levi bok",
  "Left flank defends poorly": "Leva strana loše brani",
@@ -5198,7 +5198,7 @@
  "You're stronger by {f1} R5 — the guide: the better team should play more offensively.": "Jači si za {f1} R5 — uputstvo: bolji tim treba da igra ofanzivnije.",
  "Younger is shown as better": "Mlađi se prikazuje kao bolji",
  "your": "kod tebe",
- "Your {youWho}: {members}": "Kod tebe ({youWho}): {members}",
+ "Your {youWho}:": "Kod tebe ({youWho}):",
  "Your A and B team": "Tvoj A i B tim",
  "Your agent: up to": "Tvoj agent: do",
  "Your agent: up to {max_bid}": "Tvoj agent: do {max_bid}",
@@ -6380,5 +6380,16 @@
  "Same as TM": "Kao TM",
  "Follows the language chosen in TM's settings": "Prati jezik izabran u TM podešavanjima",
  "Change TM's language too": "Promeni i jezik TM-a",
- "Change@col": "Promena"
+ "Change@col": "Promena",
+ "Left@count": "Preost.",
+ "Expected value = bonus × chance": "Očekivana vrednost = bonus × šansa",
+ "Counters: {vs}.": "Kontre: {vs}.",
+ "Counters: {vs}; they play attacking.": "Kontre: {vs}; igraju ofanzivno.",
+ "their centre-backs {a} vs your forwards {b}": "kod njih štoperi {a}, kod tebe napadači {b}",
+ "their back line {a} vs your attackers {b}": "kod njih zadnja linija {a}, kod tebe napadači {b}",
+ "their left side (your right) {a} vs your right wing {b}": "njihova leva strana (tvoja desna) {a}, tvoje desno krilo {b}",
+ "their right side (your left) {a} vs your left wing {b}": "njihova desna strana (tvoja leva) {a}, tvoje levo krilo {b}",
+ "their centre-backs and DMs {a} vs your playmakers {b}": "kod njih štoperi i DM {a}, kod tebe kreatori igre {b}",
+ "their defenders and DMs {a} vs your attackers {b}": "kod njih defanzivci i DM {a}, kod tebe napadači {b}",
+ "Their centre-backs and DMs {a} vs your playmakers {b}.": "Kod njih štoperi i DM {a}, kod tebe kreatori igre {b}."
 }
