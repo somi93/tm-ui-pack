@@ -2571,7 +2571,7 @@
  "Image address (https://…)": "Adresa slike (https://…)",
  "Improves": "Poboljšava",
  "in": "u",
- "In": "Dolazak",
+ "In": "Za",
  "in {countryName}": "u zemlji {countryName}",
  "in {d} day{v}": {
   "one": "za {d} dan{v}",
@@ -3559,7 +3559,9 @@
  "Other chapters": "Ostala poglavlja",
  "Other matches of this round are not available.": "Ostale utakmice ovog kola nisu dostupne.",
  "out": "ispao",
- "Out": "Van",
+ "Out": "Ispala",
+ "In@transfer": "Dolazak",
+ "Out@transfer": "Odlazak",
  "out · {stage}": "ispao · {stage}",
  "out {nout}": "odlasci {nout}",
  "Out {out}": "Iz lige {out}",
@@ -7126,5 +7128,10 @@
  "{done} of {total} matches analyzed": "analizirano {done} od {total} utakmica",
  "Wage {fmt} × {SEASON_WEEKS} = {money}": "Plata {fmt} × {SEASON_WEEKS} = {money}",
  "Sign-on fee {money2} ÷ {v} seasons = {money3}": "Naknada za potpis {money2} ÷ sezona: {v} = {money3}",
- "Wage {fmt} × {SEASON_WEEKS} = {money} Sign-on fee {money2} ÷ {v} seasons = {money3}": "Plata {fmt} × {SEASON_WEEKS} = {money} Naknada za potpis {money2} ÷ sezona: {v} = {money3}"
+ "Wage {fmt} × {SEASON_WEEKS} = {money} Sign-on fee {money2} ÷ {v} seasons = {money3}": "Plata {fmt} × {SEASON_WEEKS} = {money} Naknada za potpis {money2} ÷ sezona: {v} = {money3}",
+ "youth potential": "potencijal mladih",
+ "senior potential": "potencijal seniora",
+ "peak areas": "oblasti vrhunca",
+ "Relegation": "Ispadanje",
+ "Playoffs": "Baraž"
 }

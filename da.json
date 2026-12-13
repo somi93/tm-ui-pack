@@ -2421,7 +2421,7 @@
  "Image address (https://…)": "Billedadresse (https://…)",
  "Improves": "Forbedrer",
  "in": "i",
- "In": "Ind",
+ "In": "Om",
  "in {countryName}": "i {countryName}",
  "in {d} day{v}": {
   "one": "om {d} dag{v}",
@@ -3378,7 +3378,7 @@
  "Options": "Muligheder",
  "or": "eller",
  "or a QM ticket": "eller en QM-billet",
- "Order": "Bestilling",
+ "Order": "Ordre",
  "Order {v}": "Ordre {v}",
  "Order {v} — saving through TM…": "Ordre {v} — gemmer via TM…",
  "Order {v} deleted through TM.": "Ordre {v} slettet via TM.",
@@ -3390,7 +3390,9 @@
  "Other chapters": "Andre kapitler",
  "Other matches of this round are not available.": "De andre kampe i denne runde er ikke tilgængelige.",
  "out": "ud",
- "Out": "Ud",
+ "Out": "Ude",
+ "In@transfer": "Ind",
+ "Out@transfer": "Ud",
  "out · {stage}": "udgået · {stage}",
  "out {nout}": "ud {nout}",
  "Out {out}": "Ud {out}",
@@ -6930,5 +6932,10 @@
  "{done} of {total} matches analyzed": "{done} af {total} kampe analyseret",
  "Wage {fmt} × {SEASON_WEEKS} = {money}": "Løn {fmt} × {SEASON_WEEKS} = {money}",
  "Sign-on fee {money2} ÷ {v} seasons = {money3}": "Ansættelsesgebyr {money2} ÷ {v} sæsoner = {money3}",
- "Wage {fmt} × {SEASON_WEEKS} = {money} Sign-on fee {money2} ÷ {v} seasons = {money3}": "Løn {fmt} × {SEASON_WEEKS} = {money} Ansættelsesgebyr {money2} ÷ {v} sæsoner = {money3}"
+ "Wage {fmt} × {SEASON_WEEKS} = {money} Sign-on fee {money2} ÷ {v} seasons = {money3}": "Løn {fmt} × {SEASON_WEEKS} = {money} Ansættelsesgebyr {money2} ÷ {v} sæsoner = {money3}",
+ "youth potential": "ungdomspotentiale",
+ "senior potential": "seniorpotentiale",
+ "peak areas": "loftsområder",
+ "Relegation": "Nedrykning",
+ "Playoffs": "Playoff"
 }

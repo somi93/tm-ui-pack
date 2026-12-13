@@ -2427,7 +2427,7 @@
  "Image address (https://…)": "Indirizzo dell'immagine (https://…)",
  "Improves": "Migliora",
  "in": "in",
- "In": "Arrivo",
+ "In": "Tra",
  "in {countryName}": "in {countryName}",
  "in {d} day{v}": {
   "one": "tra {d} giorno{v}",
@@ -3396,7 +3396,9 @@
  "Other chapters": "Altri capitoli",
  "Other matches of this round are not available.": "Le altre partite di questa giornata non sono disponibili.",
  "out": "uscite",
- "Out": "Partenza",
+ "Out": "Eliminata",
+ "In@transfer": "Arrivo",
+ "Out@transfer": "Partenza",
  "out · {stage}": "eliminato · {stage}",
  "out {nout}": "partenze {nout}",
  "Out {out}": "Dal campionato {out}",
@@ -6972,5 +6974,10 @@
  "{done} of {total} matches analyzed": "{done} di {total} partite analizzate",
  "Wage {fmt} × {SEASON_WEEKS} = {money}": "Stipendio {fmt} × {SEASON_WEEKS} = {money}",
  "Sign-on fee {money2} ÷ {v} seasons = {money3}": "Premio alla firma {money2} ÷ {v} stagioni = {money3}",
- "Wage {fmt} × {SEASON_WEEKS} = {money} Sign-on fee {money2} ÷ {v} seasons = {money3}": "Stipendio {fmt} × {SEASON_WEEKS} = {money} Bonus di firma {money2} ÷ {v} stagioni = {money3}"
+ "Wage {fmt} × {SEASON_WEEKS} = {money} Sign-on fee {money2} ÷ {v} seasons = {money3}": "Stipendio {fmt} × {SEASON_WEEKS} = {money} Bonus di firma {money2} ÷ {v} stagioni = {money3}",
+ "youth potential": "potenziale giovanile",
+ "senior potential": "potenziale senior",
+ "peak areas": "aree del tetto",
+ "Relegation": "Retrocessione",
+ "Playoffs": "Spareggi"
 }

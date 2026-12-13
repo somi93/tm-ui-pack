@@ -2427,7 +2427,7 @@
  "Image address (https://…)": "Bildadresse (https://…)",
  "Improves": "Verbessert",
  "in": "in",
- "In": "Zugang",
+ "In": "In",
  "in {countryName}": "in {countryName}",
  "in {d} day{v}": {
   "one": "in {d} Tag{v}",
@@ -3384,7 +3384,7 @@
  "Options": "Optionen",
  "or": "oder",
  "or a QM ticket": "oder ein Schnellspiel-Ticket",
- "Order": "Bestellung",
+ "Order": "Anweisung",
  "Order {v}": "Anweisung {v}",
  "Order {v} — saving through TM…": "Anweisung {v} — wird über TM gespeichert…",
  "Order {v} deleted through TM.": "Anweisung {v} über TM gelöscht.",
@@ -3396,7 +3396,9 @@
  "Other chapters": "Andere Kapitel",
  "Other matches of this round are not available.": "Die anderen Spiele dieses Spieltags sind nicht verfügbar.",
  "out": "Abgang",
- "Out": "Abgang",
+ "Out": "Ausgeschieden",
+ "In@transfer": "Zugang",
+ "Out@transfer": "Abgang",
  "out · {stage}": "ausgeschieden · {stage}",
  "out {nout}": "Abgänge {nout}",
  "Out {out}": "Aus der Liga {out}",
@@ -6948,5 +6950,10 @@
  "{done} of {total} matches analyzed": "{done} von {total} Spielen analysiert",
  "Wage {fmt} × {SEASON_WEEKS} = {money}": "Gehalt {fmt} × {SEASON_WEEKS} = {money}",
  "Sign-on fee {money2} ÷ {v} seasons = {money3}": "Handgeld {money2} ÷ {v} Saisons = {money3}",
- "Wage {fmt} × {SEASON_WEEKS} = {money} Sign-on fee {money2} ÷ {v} seasons = {money3}": "Gehalt {fmt} × {SEASON_WEEKS} = {money} Handgeld {money2} ÷ {v} Saisons = {money3}"
+ "Wage {fmt} × {SEASON_WEEKS} = {money} Sign-on fee {money2} ÷ {v} seasons = {money3}": "Gehalt {fmt} × {SEASON_WEEKS} = {money} Handgeld {money2} ÷ {v} Saisons = {money3}",
+ "youth potential": "Jugend-Potenzial",
+ "senior potential": "Senior-Potenzial",
+ "peak areas": "Bereiche der Obergrenze",
+ "Relegation": "Abstieg",
+ "Playoffs": "Relegation"
 }
