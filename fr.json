@@ -47,6 +47,13 @@
   "other": "· {bad} problèmes"
  },
  "· {f2} with positions": "· {f2} avec les postes",
+ "{r} shown": "affiché {r}",
+ "· {r} shown": "· affiché {r}",
+ "· out of position (level {fit}) · {preview} shown": "· hors position (niveau {fit}) · affiché {preview}",
+ "Average R5 of the starting XI, with the estimated out-of-position penalty": "R5 moyen du onze de départ, avec la pénalité estimée de jeu hors position",
+ "Average R5 of the starting XI after {minute} minutes, with the estimated out-of-position penalty and fatigue": "R5 moyen du onze de départ après {minute} minutes, avec la pénalité estimée de jeu hors position et la fatigue",
+ "now {f2}": "actuel {f2}",
+ "Your line-up now, in this formation": "Ta composition actuelle, dans ce système",
  "· {fitaPts} pts": "· {fitaPts} pts",
  "· {fmt} pts": "· {fmt} pts",
  "· {goals} goals": {
@@ -629,6 +636,15 @@
  "{length} ties": {
   "one": "{length} confrontation",
   "other": "{length} confrontations"
+ },
+ "winners of": "vainqueurs de",
+ "knocked out of": "éliminés au",
+ "Knocked out of this round of the other cup, they continue here": "Les éliminés de ce tour de l'autre coupe continuent ici",
+ "more on TM's list are still in": "autres de la liste de TM sont encore en lice :",
+ "the other cup": "l'autre coupe",
+ "{ties} ties": {
+  "one": "{ties} confrontation",
+  "other": "{ties} confrontations"
  },
  "{length} to reveal": "{length} à révéler",
  "{length}/30 · shown instead of the player's name": "{length}/30 · affiché à la place du nom du joueur",
@@ -1731,6 +1747,8 @@
  "Coach": "Sélectionneur",
  "Coef.": "Coef.",
  "Coefficient": "Coefficient",
+ "Coefficient rank {rank}": "Rang au coefficient : {rank}",
+ "Clubs entering later rounds": "Clubs entrant dans les tours suivants",
  "Coefficients": "Coefficients",
  "Collapse all": "Tout réduire",
  "color-mix(in srgb, var(--tmr-accent) {pct}%, transparent)": "color-mix(in srgb, var(--tmr-accent) {pct}%, transparent)",
@@ -3197,6 +3215,7 @@
  "No sponsor deal —": "Aucun contrat de sponsor —",
  "No sponsor signed": "Aucun sponsor signé",
  "No statistics for this season.": "Aucune statistique pour cette saison.",
+ "No statistics yet this season.": "Pas encore de statistiques cette saison.",
  "No statistics yet.": "Pas encore de statistiques.",
  "No style gives you a clear edge over their line-up.": "Aucun style ne te donne un net avantage sur leur composition.",
  "No substitutes": "Aucun remplaçant",
@@ -3861,6 +3880,7 @@
  },
  "Remove {v}": "Retirer {v}",
  "Remove buddy": "Retirer l'ami",
+ "Remove skill": "Retirer la compétence",
  "Remove from shortlist": "Retirer de la liste de suivi",
  "Remove From Shortlist": "Retirer de la liste de suivi",
  "Remove seats": "Retirer des places",
@@ -5956,6 +5976,14 @@
  "Tac": "Tac",
  "round {k} of {n}": "journée {k} sur {n}",
  "Draws are made {d1} and {d2} at {t}.": "Les tirages au sort ont lieu {d1} et {d2} à {t}.",
+ "Draw not made yet": "Tirage pas encore effectué",
+ "Waiting for the draw": "En attente du tirage",
+ "Waiting for the draw.": "En attente du tirage.",
+ "The draw for {name} hasn't been made yet.": "Le tirage de {name} n'a pas encore été effectué.",
+ "{first} rounds": {
+  "one": "{first} tour",
+  "other": "{first} tours"
+ },
  "Draws are made {d1} at {t}.": "Le tirage au sort a lieu {d1} à {t}.",
  "{n} Wins": {
   "one": "{n} victoire",
@@ -6572,6 +6600,7 @@
  "Referrals": "Parrainages",
  "Refresh data": "Actualiser les données",
  "Seeded": "Têtes de série",
+ "Seeded or unseeded depending on their coefficient": "Têtes de série ou non, selon leur coefficient",
  "Seeding": "Têtes de série",
  "Unseeded": "Sans tête de série",
  "Seniors": "Seniors",

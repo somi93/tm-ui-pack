@@ -47,6 +47,13 @@
   "other": "· {bad} problemer"
  },
  "· {f2} with positions": "· {f2} med positioner",
+ "{r} shown": "vist {r}",
+ "· {r} shown": "· vist {r}",
+ "· out of position (level {fit}) · {preview} shown": "· ude af position (niveau {fit}) · vist {preview}",
+ "Average R5 of the starting XI, with the estimated out-of-position penalty": "Gennemsnitlig R5 for startelleveren, med det anslåede fradrag for spil ude af position",
+ "Average R5 of the starting XI after {minute} minutes, with the estimated out-of-position penalty and fatigue": "Gennemsnitlig R5 for startelleveren efter {minute} minutter, med det anslåede fradrag for spil ude af position og træthed",
+ "now {f2}": "nu {f2}",
+ "Your line-up now, in this formation": "Din opstilling nu, i denne formation",
  "· {fitaPts} pts": "· {fitaPts} point",
  "· {fmt} pts": "· {fmt} point",
  "· {goals} goals": {
@@ -611,6 +618,15 @@
  "{length} ties": {
   "one": "{length} opgør",
   "other": "{length} opgør"
+ },
+ "winners of": "vindere fra",
+ "knocked out of": "slået ud i",
+ "Knocked out of this round of the other cup, they continue here": "De, der er slået ud i denne runde af den anden turnering, fortsætter her",
+ "more on TM's list are still in": "til fra TM’s liste er stadig med i:",
+ "the other cup": "den anden turnering",
+ "{ties} ties": {
+  "one": "{ties} opgør",
+  "other": "{ties} opgør"
  },
  "{length} to reveal": "{length} at afsløre",
  "{length}/30 · shown instead of the player's name": "{length}/30 · vises i stedet for spillerens navn",
@@ -1710,6 +1726,8 @@
  "Coach": "Landstræner",
  "Coef.": "Koef.",
  "Coefficient": "Koefficient",
+ "Coefficient rank {rank}": "Placering efter koefficient: {rank}",
+ "Clubs entering later rounds": "Klubber der går ind i senere runder",
  "Coefficients": "Koefficienter",
  "Collapse all": "Skjul alle",
  "color-mix(in srgb, var(--tmr-accent) {pct}%, transparent)": "color-mix(in srgb, var(--tmr-accent) {pct}%, transparent)",
@@ -3176,6 +3194,7 @@
  "No sponsor deal —": "Ingen sponsoraftale —",
  "No sponsor signed": "Ingen sponsor underskrevet",
  "No statistics for this season.": "Ingen statistik for denne sæson.",
+ "No statistics yet this season.": "Ingen statistik endnu i denne sæson.",
  "No statistics yet.": "Endnu ingen statistik.",
  "No style gives you a clear edge over their line-up.": "Ingen stil giver dig en tydelig fordel over deres opstilling.",
  "No substitutes": "Ingen indskiftere",
@@ -3837,6 +3856,7 @@
  },
  "Remove {v}": "Fjern {v}",
  "Remove buddy": "Fjern ven",
+ "Remove skill": "Fjern færdighed",
  "Remove from shortlist": "Fjern fra ønskelisten",
  "Remove From Shortlist": "Fjern fra ønskelisten",
  "Remove seats": "Fjern pladser",
@@ -5890,6 +5910,14 @@
  "Tac": "Tak",
  "round {k} of {n}": "runde {k} af {n}",
  "Draws are made {d1} and {d2} at {t}.": "Lodtrækningerne foregår {d1} og {d2} kl. {t}.",
+ "Draw not made yet": "Lodtrækningen er ikke foretaget endnu",
+ "Waiting for the draw": "Venter på lodtrækningen",
+ "Waiting for the draw.": "Venter på lodtrækningen.",
+ "The draw for {name} hasn't been made yet.": "Lodtrækningen til {name} er ikke foretaget endnu.",
+ "{first} rounds": {
+  "one": "{first} runde",
+  "other": "{first} runder"
+ },
  "Draws are made {d1} at {t}.": "Lodtrækningen foregår {d1} kl. {t}.",
  "{n} Wins": {
   "one": "{n} sejr",
@@ -6500,6 +6528,7 @@
  "Referrals": "Inviterede",
  "Refresh data": "Opdater data",
  "Seeded": "Seedet",
+ "Seeded or unseeded depending on their coefficient": "Seedet eller useedet afhængigt af koefficienten",
  "Seeding": "Seedning",
  "Unseeded": "Useedet",
  "Seniors": "Seniorer",
