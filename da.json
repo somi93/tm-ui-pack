@@ -6411,8 +6411,6 @@
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Træningsmængden i standardprogrammerne; et afbalanceret eget program er 102. TM hævede den fra 96 til 100 i februar 2013, selvom brugervejledningen stadig siger 96.",
  "Specialty skill extra": "Ekstra til specialfærdighed",
  "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Andel af træningen, der går til specialfærdigheden oven i programmet. TM oplyser intet tal, så det er et gæt, som prognosen bruger.",
- "Training kept by peaked skills": "Træning, som færdigheder ved loftet beholder",
- "Share of its training a skill in a peaked group still gets. TM only says improving it is highly unlikely, so this is an assumption used by the forecast.": "Andel af sin træning, en færdighed i en gruppe ved loftet stadig får. TM siger kun, at det er meget usandsynligt, at den forbedres, så det er et gæt, som prognosen bruger.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Specialet ({specName}) trænes en smule ekstra; TM oplyser intet tal, så {v} % af træningen antages.",
  "Default: {shown}": "Standard: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Prikker er værd 10, 7, 6 og 2 — 2 i hver gruppe bevarer det fulde beløb ({MAX_TOTAL}); standardprogrammer {STANDARD_TOTAL}",
@@ -7002,14 +7000,14 @@
  "Until age 28.11": "Indtil 28.11 år",
  "Until age 29.11": "Indtil 29.11 år",
  "Full training 102 ({points})": "Fuld træning 102 ({points})",
- "Limit of this group's skill sum in the forecast. Peaks set the balance between the groups: the group with the highest level is not held back, the others stop as much lower as their level is.": "Grænse for gruppens færdighedssum i prognosen. Lofterne bestemmer balancen mellem grupperne: gruppen med det højeste niveau holdes ikke tilbage, de andre stopper så meget lavere, som deres niveau er lavere.",
  "Type the routine you expect at the end": "Skriv den rutine, du forventer til sidst",
  "Your pace: +{v} routine per season, from the routine you typed; it stays for other horizons": "Dit tempo: +{v} rutine pr. sæson, ud fra den rutine du skrev; det gælder også for andre perioder",
  "Routine at the end": "Rutine til sidst",
  "Back to this season's pace": "Tilbage til denne sæsons tempo",
  "Goalkeepers: only the ASI follows from TI; the skills are not split.": "Målmænd: kun ASI følger af TI; færdighederne fordeles ikke.",
  "Default: {v} (every skill of the group at 20, the most it can be)": "Standard: {v} (alle gruppens færdigheder på 20, det højeste muligt)",
- "The forecast reads the levels as the balance between the groups, not as a ceiling: 1/4 in every group grows the same as 4/4 in every group.": "Prognosen læser niveauerne som balancen mellem grupperne, ikke som et loft: 1/4 i alle grupper vokser lige så meget som 4/4 i alle grupper.",
+ "In the forecast a group that reaches its peak gets no training of its own. That training goes at random to every skill below 20, so growth never stops.": "I prognosen får en gruppe, der når sin top, ingen egen træning. Den træning går tilfældigt til alle færdigheder under 20, så væksten stopper aldrig.",
  "No training yet: typical TI for age {Y}": "Ingen træning endnu: typisk TI som {Y}-årig",
- "No training yet: TI starts from the typical value for his age. Edit it once he has trained.": "Ingen træning endnu: TI starter fra den typiske værdi for hans alder. Ret det, når han har trænet."
+ "No training yet: TI starts from the typical value for his age. Edit it once he has trained.": "Ingen træning endnu: TI starter fra den typiske værdi for hans alder. Ret det, når han har trænet.",
+ "Limit of this group's skill sum in the forecast, from its peak level. Past it the group gets no training of its own, only its share of what is spread at random over every skill below 20.": "Grænse for gruppens sum af færdigheder i prognosen, ud fra topniveauet. Efter grænsen får gruppen ingen egen træning, kun sin del af det, der fordeles tilfældigt på alle færdigheder under 20."
 }

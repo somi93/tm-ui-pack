@@ -6601,8 +6601,6 @@
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Količina treninga standardnih programa; ravnomeran custom program je 102. TM ju je u februaru 2013. podigao sa 96 na 100, mada njegovo uputstvo još piše 96.",
  "Specialty skill extra": "Dodatak za specijalnost",
  "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Deo treninga koji ide specijalnoj veštini preko programa. TM ne daje broj, pa je ovo pretpostavka koju koristi prognoza.",
- "Training kept by peaked skills": "Trening koji ostaje veštinama na piku",
- "Share of its training a skill in a peaked group still gets. TM only says improving it is highly unlikely, so this is an assumption used by the forecast.": "Deo svog treninga koji veština u grupi na piku i dalje dobija. TM kaže samo da je napredak vrlo malo verovatan, pa je ovo pretpostavka koju koristi prognoza.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Specijalnost ({specName}) se trenira malo više; TM ne daje broj, pa se pretpostavlja {v} % treninga.",
  "Default: {shown}": "Podrazumevano: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Tačke vrede 10, 7, 6 i 2 — po 2 u svakoj grupi daju pun iznos ({MAX_TOTAL}); standardni programi {STANDARD_TOTAL}",
@@ -7204,14 +7202,14 @@
  "Until age 28.11": "Do 28.11 godina",
  "Until age 29.11": "Do 29.11 godina",
  "Full training 102 ({points})": "Pun trening 102 ({points})",
- "Limit of this group's skill sum in the forecast. Peaks set the balance between the groups: the group with the highest level is not held back, the others stop as much lower as their level is.": "Granica zbira veština ove grupe u prognozi. Pikovi određuju odnos među grupama: grupa sa najvišim nivoom se ne koči, ostale staju onoliko niže koliko im je nivo niži.",
  "Type the routine you expect at the end": "Upiši rutinu koju očekuješ na kraju",
  "Your pace: +{v} routine per season, from the routine you typed; it stays for other horizons": "Tvoj tempo: +{v} rutine po sezoni, iz rutine koju si upisao; važi i za druge periode",
  "Routine at the end": "Rutina na kraju",
  "Back to this season's pace": "Nazad na tempo ove sezone",
  "Goalkeepers: only the ASI follows from TI; the skills are not split.": "Golmani: iz TI se računa samo ASI; veštine se ne raspoređuju.",
  "Default: {v} (every skill of the group at 20, the most it can be)": "Podrazumevano: {v} (sve veštine grupe na 20, najviše što može)",
- "The forecast reads the levels as the balance between the groups, not as a ceiling: 1/4 in every group grows the same as 4/4 in every group.": "Prognoza nivoe čita kao odnos među grupama, ne kao plafon: 1/4 u svim grupama raste isto kao 4/4 u svim grupama.",
+ "In the forecast a group that reaches its peak gets no training of its own. That training goes at random to every skill below 20, so growth never stops.": "U prognozi grupa koja dostigne pik više ne dobija sopstveni trening. Taj trening ide nasumično na sve veštine ispod 20, pa rast nikad ne staje.",
  "No training yet: typical TI for age {Y}": "Još nijedan trening: tipičan TI za {Y} godina",
- "No training yet: TI starts from the typical value for his age. Edit it once he has trained.": "Još nijedan trening: TI kreće od tipične vrednosti za njegove godine. Izmeni ga kad odradi prve treninge."
+ "No training yet: TI starts from the typical value for his age. Edit it once he has trained.": "Još nijedan trening: TI kreće od tipične vrednosti za njegove godine. Izmeni ga kad odradi prve treninge.",
+ "Limit of this group's skill sum in the forecast, from its peak level. Past it the group gets no training of its own, only its share of what is spread at random over every skill below 20.": "Granica zbira veština ove grupe u prognozi, po nivou pika. Posle nje grupa ne dobija sopstveni trening, samo svoj deo onoga što se nasumično deli na sve veštine ispod 20."
 }

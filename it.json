@@ -6450,8 +6450,6 @@
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Quantità di allenamento dei programmi standard; un programma personalizzato equilibrato è 102. TM l'ha portata da 96 a 100 a febbraio 2013, anche se la sua guida utente dice ancora 96.",
  "Specialty skill extra": "Extra per l'abilità di specialità",
  "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Quota di allenamento che va all'abilità di specialità oltre al programma. TM non indica alcun numero, quindi è un'ipotesi usata dalla previsione.",
- "Training kept by peaked skills": "Allenamento mantenuto dalle abilità al tetto",
- "Share of its training a skill in a peaked group still gets. TM only says improving it is highly unlikely, so this is an assumption used by the forecast.": "Quota di allenamento che un'abilità di un gruppo al tetto riceve ancora. TM dice solo che migliorarla è molto improbabile, quindi è un'ipotesi usata dalla previsione.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "La specialità ({specName}) si allena un po' di più; TM non fornisce numeri, quindi si assume il {v} % dell'allenamento.",
  "Default: {shown}": "Predefinito: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "I punti valgono 10, 7, 6 e 2 — 2 in ogni gruppo mantiene la quantità piena ({MAX_TOTAL}); programmi standard {STANDARD_TOTAL}",
@@ -7044,14 +7042,14 @@
  "Until age 28.11": "Fino a 28.11 anni",
  "Until age 29.11": "Fino a 29.11 anni",
  "Full training 102 ({points})": "Allenamento completo 102 ({points})",
- "Limit of this group's skill sum in the forecast. Peaks set the balance between the groups: the group with the highest level is not held back, the others stop as much lower as their level is.": "Limite della somma delle abilità di questo gruppo nella previsione. I tetti fissano l'equilibrio tra i gruppi: il gruppo con il livello più alto non viene frenato, gli altri si fermano tanto più in basso quanto più basso è il loro livello.",
  "Type the routine you expect at the end": "Scrivi la routine che ti aspetti alla fine",
  "Your pace: +{v} routine per season, from the routine you typed; it stays for other horizons": "Il tuo ritmo: +{v} di routine a stagione, dalla routine che hai scritto; vale anche per altri periodi",
  "Routine at the end": "Routine alla fine",
  "Back to this season's pace": "Torna al ritmo di questa stagione",
  "Goalkeepers: only the ASI follows from TI; the skills are not split.": "Portieri: dal TI si ricava solo l'ASI; le abilità non vengono ripartite.",
  "Default: {v} (every skill of the group at 20, the most it can be)": "Predefinito: {v} (tutte le abilità del gruppo a 20, il massimo possibile)",
- "The forecast reads the levels as the balance between the groups, not as a ceiling: 1/4 in every group grows the same as 4/4 in every group.": "La previsione legge i livelli come equilibrio tra i gruppi, non come un tetto: 1/4 in tutti i gruppi cresce come 4/4 in tutti i gruppi.",
+ "In the forecast a group that reaches its peak gets no training of its own. That training goes at random to every skill below 20, so growth never stops.": "Nella previsione un gruppo che raggiunge il tetto non riceve più allenamento proprio. Quell'allenamento va a caso su tutte le abilità sotto 20, quindi la crescita non si ferma mai.",
  "No training yet: typical TI for age {Y}": "Ancora nessun allenamento: TI tipico a {Y} anni",
- "No training yet: TI starts from the typical value for his age. Edit it once he has trained.": "Ancora nessun allenamento: il TI parte dal valore tipico per la sua età. Modificalo quando si sarà allenato."
+ "No training yet: TI starts from the typical value for his age. Edit it once he has trained.": "Ancora nessun allenamento: il TI parte dal valore tipico per la sua età. Modificalo quando si sarà allenato.",
+ "Limit of this group's skill sum in the forecast, from its peak level. Past it the group gets no training of its own, only its share of what is spread at random over every skill below 20.": "Limite della somma delle abilità di questo gruppo nella previsione, dal livello del tetto. Oltre il limite il gruppo non riceve allenamento proprio, solo la sua parte di ciò che viene distribuito a caso su tutte le abilità sotto 20."
 }

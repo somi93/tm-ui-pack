@@ -6948,8 +6948,6 @@
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Ilość treningu w programach standardowych; zrównoważony własny program to 102. TM podniósł ją z 96 do 100 w lutym 2013, choć jego poradnik wciąż podaje 96.",
  "Specialty skill extra": "Dodatek dla specjalności",
  "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Część treningu, która trafia do umiejętności specjalnej ponad program. TM nie podaje liczby, więc to założenie używane w prognozie.",
- "Training kept by peaked skills": "Trening zachowany przez umiejętności na pułapie",
- "Share of its training a skill in a peaked group still gets. TM only says improving it is highly unlikely, so this is an assumption used by the forecast.": "Część treningu, którą umiejętność w grupie na pułapie nadal dostaje. TM mówi tylko, że jej poprawa jest bardzo mało prawdopodobna, więc to założenie używane w prognozie.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Specjalność ({specName}) jest trenowana nieco więcej; TM nie podaje liczby, więc zakładamy {v} % treningu.",
  "Default: {shown}": "Domyślnie: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Kropki są warte 10, 7, 6 i 2 — po 2 w każdej grupie daje pełną ilość ({MAX_TOTAL}); programy standardowe {STANDARD_TOTAL}",
@@ -7593,14 +7591,14 @@
  "Until age 28.11": "Do wieku 28.11",
  "Until age 29.11": "Do wieku 29.11",
  "Full training 102 ({points})": "Pełny trening 102 ({points})",
- "Limit of this group's skill sum in the forecast. Peaks set the balance between the groups: the group with the highest level is not held back, the others stop as much lower as their level is.": "Limit sumy umiejętności tej grupy w prognozie. Pułapy wyznaczają proporcje między grupami: grupa z najwyższym poziomem nie jest hamowana, pozostałe zatrzymują się o tyle niżej, o ile niższy jest ich poziom.",
  "Type the routine you expect at the end": "Wpisz rutynę, której spodziewasz się na końcu",
  "Your pace: +{v} routine per season, from the routine you typed; it stays for other horizons": "Twoje tempo: +{v} rutyny na sezon, z wpisanej rutyny; obowiązuje też dla innych okresów",
  "Routine at the end": "Rutyna na końcu",
  "Back to this season's pace": "Wróć do tempa tego sezonu",
  "Goalkeepers: only the ASI follows from TI; the skills are not split.": "Bramkarze: z TI wynika tylko ASI; umiejętności nie są rozdzielane.",
  "Default: {v} (every skill of the group at 20, the most it can be)": "Domyślnie: {v} (wszystkie umiejętności grupy na 20, więcej się nie da)",
- "The forecast reads the levels as the balance between the groups, not as a ceiling: 1/4 in every group grows the same as 4/4 in every group.": "Prognoza czyta poziomy jako proporcje między grupami, nie jako sufit: 1/4 we wszystkich grupach rośnie tak samo jak 4/4 we wszystkich grupach.",
+ "In the forecast a group that reaches its peak gets no training of its own. That training goes at random to every skill below 20, so growth never stops.": "W prognozie grupa, która osiągnie pułap, nie dostaje już własnego treningu. Ten trening trafia losowo na wszystkie umiejętności poniżej 20, więc rozwój nigdy się nie zatrzymuje.",
  "No training yet: typical TI for age {Y}": "Jeszcze bez treningu: typowy TI w wieku {Y} lat",
- "No training yet: TI starts from the typical value for his age. Edit it once he has trained.": "Jeszcze bez treningu: TI zaczyna od typowej wartości dla jego wieku. Zmień go, gdy już potrenuje."
+ "No training yet: TI starts from the typical value for his age. Edit it once he has trained.": "Jeszcze bez treningu: TI zaczyna od typowej wartości dla jego wieku. Zmień go, gdy już potrenuje.",
+ "Limit of this group's skill sum in the forecast, from its peak level. Past it the group gets no training of its own, only its share of what is spread at random over every skill below 20.": "Granica sumy umiejętności tej grupy w prognozie, według poziomu pułapu. Powyżej niej grupa nie dostaje własnego treningu, tylko swoją część tego, co jest losowo rozdzielane na wszystkie umiejętności poniżej 20."
 }
