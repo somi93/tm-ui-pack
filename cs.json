@@ -5573,7 +5573,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "Rozkvět začal ve věku {start} ({source}), skončí ve věku {end}.00 — za {left} týd.",
  "Bloom starts at {v}": "Rozkvět začne ve věku {v}",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Rozkvět neznámý (žádná použitelná zpráva skauta): TI se extrapoluje bez rozkvětu.",
- "Bloom unknown, assumed over (age 23+).": "Rozkvět neznámý, předpokládá se, že skončil (věk 23+).",
+ "Bloom unknown, assumed over (age 25+).": "Rozkvět neznámý, předpokládá se, že skončil (věk 25+).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Rozkvět neznámý: skončil, nebo pozdní rozkvět stále probíhá.",
  "End of next season": "Konec příští sezóny",
  "End of this season": "Konec této sezóny",
  "Future": "Budoucnost",
@@ -6952,7 +6953,7 @@
  "of 102": "ze 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Objem tréninku standardních programů; vyvážený vlastní program má 102. TM ho v únoru 2013 zvýšil z 96 na 100, i když jeho uživatelská příručka stále uvádí 96.",
  "Specialty skill extra": "Navíc pro specializaci",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Podíl tréninku, který jde navíc k programu do dovednosti specializace. TM neuvádí žádné číslo, takže jde o předpoklad, se kterým pracuje prognóza.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Podíl tréninku, který jde navíc k programu do dovednosti specializace, dokud její skupina dovedností nedosáhne stropu. TM neuvádí žádné číslo; výchozí hodnota byla změřena na týdenní historii dovedností.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Specializace ({specName}) se trénuje o něco víc; TM neuvádí žádné číslo, proto se předpokládá {v} % tréninku.",
  "Default: {shown}": "Výchozí: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Tečky mají hodnotu 10, 7, 6 a 2 — 2 v každé skupině zachovají plný objem ({MAX_TOTAL}); standardní programy {STANDARD_TOTAL}",
@@ -7641,5 +7642,9 @@
  "potential": "potenciál",
  "Show the scouted potential (1–20) of every player": "Zobrazit potenciál každého hráče podle skautů (1–20)",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "Hraje 14 hráčů s nejvyšším potenciálem podle skautů. Začíná 11 s nejlepším hodnocením na hřišti, v rozestavení, které jim nejlépe sedí; zbylí 3 přijdou na hřiště za hráče své řady, nejslabší jako poslední. Bere se ohled na zraněné a potrestané hráče i na limit 5 cizinců.",
- "Position changes": "Změny pozic"
+ "Position changes": "Změny pozic",
+ "median": "medián",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Strop není jedno přesné číslo: limit každé skupiny dovedností leží někde v rozmezí své úrovně. Toto je nejnižší a nejvyšší výsledek ze všech kombinací limitů a medián.",
+ "Range by peak limits": "Rozmezí podle stropů"
 }

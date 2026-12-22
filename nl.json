@@ -5156,7 +5156,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "Groeispurt begon op leeftijd {start} ({source}), voorbij op {end}.00 — over {left} weken.",
  "Bloom starts at {v}": "Groeispurt begint op leeftijd {v}",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Groeispurt onbekend (geen bruikbaar scoutrapport): TI wordt geëxtrapoleerd zonder groeispurt.",
- "Bloom unknown, assumed over (age 23+).": "Groeispurt onbekend, aangenomen voorbij (leeftijd 23+).",
+ "Bloom unknown, assumed over (age 25+).": "Groeispurt onbekend, aangenomen voorbij (leeftijd 25+).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Groeispurt onbekend: hij is voorbij, of een late groeispurt loopt nog.",
  "End of next season": "Einde volgend seizoen",
  "End of this season": "Einde dit seizoen",
  "Future": "Toekomst",
@@ -6474,7 +6475,7 @@
  "of 102": "van 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Trainingshoeveelheid van de standaardprogramma's; een gebalanceerd eigen programma is 102. TM verhoogde die in februari 2013 van 96 naar 100, hoewel de handleiding nog steeds 96 vermeldt.",
  "Specialty skill extra": "Extra voor specialiteitsvaardigheid",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Deel van de training dat bovenop het programma naar de specialiteitsvaardigheid gaat. TM geeft geen getal, dus dit is een aanname die de prognose gebruikt.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Deel van de training dat bovenop het programma naar de specialiteitsvaardigheid gaat, tot de vaardigheidsgroep ervan de piek bereikt. TM geeft geen getal; de standaardwaarde is gemeten op de wekelijkse vaardigheidsgeschiedenis.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Specialiteit ({specName}) wordt iets extra getraind; TM geeft geen getal, dus er wordt {v} % van de training aangenomen.",
  "Default: {shown}": "Standaard: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Stippen zijn 10, 7, 6 en 2 waard — 2 in elke groep behoudt de volledige hoeveelheid ({MAX_TOTAL}); standaardprogramma's {STANDARD_TOTAL}",
@@ -7137,5 +7138,9 @@
  "potential": "potentieel",
  "Show the scouted potential (1–20) of every player": "Toon het gescoute potentieel van elke speler (1–20)",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "De 14 spelers met het hoogste gescoute potentieel spelen. De 11 met de beste rating op het veld staan in de basis, in de formatie die bij hen past; de andere 3 komen erin voor een speler uit hun linie, de zwakste als laatste. Geblesseerde en geschorste spelers en de limiet van 5 buitenlanders worden gerespecteerd.",
- "Position changes": "Positiewissels"
+ "Position changes": "Positiewissels",
+ "median": "mediaan",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Een piek is niet één exact getal: de limiet van elke vaardigheidsgroep ligt ergens in het bereik van zijn niveau. Dit is het laagste en het hoogste resultaat over alle combinaties van limieten, en de mediaan.",
+ "Range by peak limits": "Bereik volgens pieken"
 }

@@ -5577,7 +5577,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "Расцвет начался в возрасте {start} ({source}), закончится в возрасте {end}.00 — осталось недель: {left}.",
  "Bloom starts at {v}": "Расцвет начинается в возрасте {v}",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Расцвет неизвестен (нет пригодного отчета скаута): TI экстраполируется без расцвета.",
- "Bloom unknown, assumed over (age 23+).": "Расцвет неизвестен, считаем, что он закончился (возраст 23+).",
+ "Bloom unknown, assumed over (age 25+).": "Расцвет неизвестен, считаем, что он закончился (возраст 25+).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Расцвет неизвестен: он закончился либо поздний расцвет еще продолжается.",
  "End of next season": "Конец следующего сезона",
  "End of this season": "Конец этого сезона",
  "Future": "Будущее",
@@ -6972,7 +6973,7 @@
  "of 102": "из 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Объем тренировки в стандартных программах; сбалансированная пользовательская программа равна 102. TM повысил его с 96 до 100 в феврале 2013 года, хотя в его руководстве по-прежнему указано 96.",
  "Specialty skill extra": "Надбавка за специализацию",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Доля тренировки, которая достается навыку специализации сверх программы. TM не называет числа, поэтому это допущение, используемое в прогнозе.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Доля тренировки, которая достается навыку специализации сверх программы, пока его группа навыков не достигнет пика. TM не называет числа; значение по умолчанию измерено по недельной истории навыков.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Специализация ({specName}) тренируется немного больше; TM не называет числа, поэтому принято {v} % тренировки.",
  "Default: {shown}": "По умолчанию: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Точки стоят 10, 7, 6 и 2 — по 2 в каждой группе сохраняют полный объем ({MAX_TOTAL}); стандартные программы {STANDARD_TOTAL}",
@@ -7686,5 +7687,9 @@
  "potential": "потенциал",
  "Show the scouted potential (1–20) of every player": "Показать потенциал каждого игрока по отчетам скаутов (1–20)",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "Играют 14 игроков с самым высоким потенциалом по отчетам скаутов. В стартовом составе выходят 11 с лучшей оценкой на поле, в подходящей им схеме; остальные 3 выходят на замену игрока своей линии, самый слабый — последним. Травмированные и дисквалифицированные игроки и лимит в 5 иностранцев учитываются.",
- "Position changes": "Смена позиций"
+ "Position changes": "Смена позиций",
+ "median": "медиана",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Пик не является одним точным числом: предел каждой группы навыков лежит где-то в диапазоне своего уровня. Это наименьший и наибольший результат по всем комбинациям пределов, а также медиана.",
+ "Range by peak limits": "Диапазон по пикам"
 }

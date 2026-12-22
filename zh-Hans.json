@@ -4532,7 +4532,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "爆发期始于{start}岁（{source}），将在{end}.00岁结束——还有{left}周。",
  "Bloom starts at {v}": "爆发期将从{v}岁开始",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "爆发期未知（没有可用的球探报告）：TI按无爆发期外推。",
- "Bloom unknown, assumed over (age 23+).": "爆发期未知，视为已结束（23岁以上）。",
+ "Bloom unknown, assumed over (age 25+).": "爆发期未知，视为已结束（25岁以上）。",
+ "Bloom unknown: it is over, or a late bloom is still running.": "爆发期未知：已结束，或晚熟型爆发期仍在进行。",
  "End of next season": "下赛季末",
  "End of this season": "本赛季末",
  "Future": "未来",
@@ -5757,7 +5758,7 @@
  "of 102": "共102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "标准训练方案的训练量；均衡的自定义方案为102。TM于2013年2月将其从96提高到100，但其用户指南仍写着96。",
  "Specialty skill extra": "特长技能额外训练",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "在训练方案之外分配给特长技能的训练比例。TM未给出具体数字，这是预测所用的假设。",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "在训练方案之外分配给特长技能的训练比例，直到其技能分组达到巅峰为止。TM未给出具体数字；默认值根据每周技能历史测得。",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "特长（{specName}）会多训练一点；TM未给出具体数字，因此假定占训练的{v}%。",
  "Default: {shown}": "默认：{shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "每个点依次值10、7、6和2——每组各2点即为满额（{MAX_TOTAL}）；标准方案为{STANDARD_TOTAL}",
@@ -6381,5 +6382,9 @@
  "potential": "潜力",
  "Show the scouted potential (1–20) of every player": "显示每名球员的球探评估潜力（1–20）",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "球探评估潜力最高的14名球员出场。其中场上评分最高的11人以适合他们的阵型首发；另外3人替换同一线的球员登场，最弱的最后上场。受伤、停赛的球员以及5名外籍球员的上限均已考虑在内。",
- "Position changes": "位置调整"
+ "Position changes": "位置调整",
+ "median": "中位数",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "巅峰不是一个确切的数字：每个技能分组的上限位于其等级对应的区间内。这里显示所有上限组合中的最低和最高结果，以及中位数。",
+ "Range by peak limits": "按巅峰上限的区间"
 }

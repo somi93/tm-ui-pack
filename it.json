@@ -5159,7 +5159,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "La sbocciatura è iniziata a {start} ({source}) e finisce a {end}.00 — tra {left} settimane.",
  "Bloom starts at {v}": "La sbocciatura inizia a {v} anni",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Sbocciatura sconosciuta (nessun rapporto dell'osservatore utilizzabile): il TI è estrapolato senza sbocciatura.",
- "Bloom unknown, assumed over (age 23+).": "Sbocciatura sconosciuta, si presume finita (23+ anni).",
+ "Bloom unknown, assumed over (age 25+).": "Sbocciatura sconosciuta, si presume finita (25+ anni).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Sbocciatura sconosciuta: è finita, oppure una sbocciatura tardiva è ancora in corso.",
  "End of next season": "Fine della prossima stagione",
  "End of this season": "Fine di questa stagione",
  "Future": "Futuro",
@@ -6474,7 +6475,7 @@
  "of 102": "su 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Quantità di allenamento dei programmi standard; un programma personalizzato equilibrato è 102. TM l'ha portata da 96 a 100 a febbraio 2013, anche se la sua guida utente dice ancora 96.",
  "Specialty skill extra": "Extra per l'abilità di specialità",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Quota di allenamento che va all'abilità di specialità oltre al programma. TM non indica alcun numero, quindi è un'ipotesi usata dalla previsione.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Quota di allenamento che va all'abilità di specialità oltre al programma, finché il suo gruppo di abilità non raggiunge il tetto. TM non indica alcun numero; il valore predefinito è stato misurato sullo storico settimanale delle abilità.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "La specialità ({specName}) si allena un po' di più; TM non fornisce numeri, quindi si assume il {v} % dell'allenamento.",
  "Default: {shown}": "Predefinito: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "I punti valgono 10, 7, 6 e 2 — 2 in ogni gruppo mantiene la quantità piena ({MAX_TOTAL}); programmi standard {STANDARD_TOTAL}",
@@ -7137,5 +7138,9 @@
  "potential": "potenziale",
  "Show the scouted potential (1–20) of every player": "Mostra il potenziale di ogni giocatore secondo gli osservatori (1–20)",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "Giocano i 14 giocatori con il potenziale più alto secondo gli osservatori. Partono titolari gli 11 con la valutazione migliore in campo, nel modulo che fa per loro; gli altri 3 entrano al posto di un giocatore del loro reparto, per ultimo il più debole. Si tiene conto di infortunati e squalificati e del limite di 5 stranieri.",
- "Position changes": "Cambi di posizione"
+ "Position changes": "Cambi di posizione",
+ "median": "mediana",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Un tetto non è un numero esatto: il limite di ogni gruppo di abilità si trova da qualche parte nell'intervallo del suo livello. Questo è il risultato più basso e quello più alto fra tutte le combinazioni di limiti, e la mediana.",
+ "Range by peak limits": "Intervallo in base ai tetti"
 }

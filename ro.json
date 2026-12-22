@@ -5365,7 +5365,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "Înflorirea a început la vârsta de {start} ({source}), se încheie la {end}.00 — peste {left} săpt.",
  "Bloom starts at {v}": "Înflorirea începe la vârsta de {v}",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Înflorire necunoscută (niciun raport de scouter utilizabil): TI este extrapolat fără înflorire.",
- "Bloom unknown, assumed over (age 23+).": "Înflorire necunoscută, presupusă încheiată (vârsta 23+).",
+ "Bloom unknown, assumed over (age 25+).": "Înflorire necunoscută, presupusă încheiată (vârsta 25+).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Înflorire necunoscută: s-a încheiat sau o înflorire târzie este încă în desfășurare.",
  "End of next season": "Sfârșitul sezonului următor",
  "End of this season": "Sfârșitul acestui sezon",
  "Future": "Viitor",
@@ -6713,7 +6714,7 @@
  "of 102": "din 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Cantitatea de antrenament a programelor standard; un program personalizat echilibrat are 102. TM a ridicat-o de la 96 la 100 în februarie 2013, deși ghidul său încă spune 96.",
  "Specialty skill extra": "Supliment pentru abilitatea de specializare",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Partea din antrenament care merge la abilitatea de specializare peste program. TM nu dă nicio cifră, deci aceasta este o presupunere folosită de prognoză.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Partea din antrenament care merge la abilitatea de specializare peste program, până când grupa ei de abilități atinge plafonul. TM nu dă nicio cifră; valoarea implicită a fost măsurată pe istoricul săptămânal al abilităților.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Specializarea ({specName}) se antrenează puțin în plus; TM nu dă nicio cifră, așa că se presupune {v} % din antrenament.",
  "Default: {shown}": "Implicit: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Punctele valorează 10, 7, 6 și 2 — cu 2 în fiecare grupă se păstrează cantitatea completă ({MAX_TOTAL}); programe standard {STANDARD_TOTAL}",
@@ -7389,5 +7390,9 @@
  "potential": "potențial",
  "Show the scouted potential (1–20) of every player": "Arată potențialul fiecărui jucător după scouteri (1–20)",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "Joacă cei 14 jucători cu cel mai mare potențial după scouteri. Încep cei 11 cu cea mai bună notă pe teren, în formația care li se potrivește; ceilalți 3 intră în locul unui jucător din linia lor, cel mai slab ultimul. Se ține cont de jucătorii accidentați și suspendați și de limita de 5 străini.",
- "Position changes": "Schimbări de poziție"
+ "Position changes": "Schimbări de poziție",
+ "median": "mediană",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Un plafon nu este un număr exact: limita fiecărei grupe de abilități se află undeva în intervalul nivelului ei. Acesta este cel mai mic și cel mai mare rezultat din toate combinațiile de limite, plus mediana.",
+ "Range by peak limits": "Interval după plafoane"
 }

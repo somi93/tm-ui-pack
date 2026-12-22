@@ -5156,7 +5156,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "O estirão começou aos {start} ({source}) e termina aos {end}.00 — em {left} semanas.",
  "Bloom starts at {v}": "O estirão começa aos {v}",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Estirão desconhecido (nenhum relatório de olheiro utilizável): o TI é extrapolado sem estirão.",
- "Bloom unknown, assumed over (age 23+).": "Estirão desconhecido, considerado encerrado (23+ anos).",
+ "Bloom unknown, assumed over (age 25+).": "Estirão desconhecido, considerado encerrado (25+ anos).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Estirão desconhecido: terminou, ou um estirão tardio ainda está em andamento.",
  "End of next season": "Fim da próxima temporada",
  "End of this season": "Fim desta temporada",
  "Future": "Futuro",
@@ -6474,7 +6475,7 @@
  "of 102": "de 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Quantidade de treino dos programas padrão; um programa personalizado equilibrado é 102. O TM aumentou de 96 para 100 em fevereiro de 2013, embora o guia do usuário ainda diga 96.",
  "Specialty skill extra": "Extra da habilidade de especialidade",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Parte do treino que vai para a habilidade de especialidade além do programa. O TM não informa nenhum número, então esta é uma suposição usada pela previsão.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Parte do treino que vai para a habilidade de especialidade além do programa, até o grupo de habilidades dela atingir o pico. O TM não informa nenhum número; o valor padrão foi medido no histórico semanal de habilidades.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "A especialidade ({specName}) é treinada um pouco a mais; o TM não informa nenhum número, então se supõe {v} % do treino.",
  "Default: {shown}": "Padrão: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Os pontos valem 10, 7, 6 e 2 — com 2 em cada grupo mantém-se a quantidade total ({MAX_TOTAL}); programas padrão {STANDARD_TOTAL}",
@@ -7137,5 +7138,9 @@
  "potential": "potencial",
  "Show the scouted potential (1–20) of every player": "Mostrar o potencial de cada jogador segundo os olheiros (1–20)",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "Jogam os 14 jogadores com o maior potencial segundo os olheiros. Começam os 11 com a melhor nota em campo, na formação que combina com eles; os outros 3 entram no lugar de um jogador do seu setor, o mais fraco por último. Lesionados, suspensos e o limite de 5 estrangeiros são respeitados.",
- "Position changes": "Mudanças de posição"
+ "Position changes": "Mudanças de posição",
+ "median": "mediana",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Um pico não é um número exato: o limite de cada grupo de habilidades fica em algum ponto da faixa do seu nível. Este é o resultado mais baixo e o mais alto entre todas as combinações de limites, e a mediana.",
+ "Range by peak limits": "Faixa conforme os picos"
 }

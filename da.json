@@ -5147,7 +5147,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "Blomstringen startede ved {start} ({source}), slutter ved {end}.00 — om {left} uger.",
  "Bloom starts at {v}": "Blomstringen starter ved {v}",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Blomstring ukendt (ingen brugbar spejderrapport): TI fremskrives uden blomstring.",
- "Bloom unknown, assumed over (age 23+).": "Blomstring ukendt, antages at være slut (alder 23+).",
+ "Bloom unknown, assumed over (age 25+).": "Blomstring ukendt, antages at være slut (alder 25+).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Blomstring ukendt: den er slut, eller en sen blomstring er stadig i gang.",
  "End of next season": "Slutningen af næste sæson",
  "End of this season": "Slutningen af denne sæson",
  "Future": "Fremtid",
@@ -6435,7 +6436,7 @@
  "of 102": "af 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Træningsmængden i standardprogrammerne; et afbalanceret eget program er 102. TM hævede den fra 96 til 100 i februar 2013, selvom brugervejledningen stadig siger 96.",
  "Specialty skill extra": "Ekstra til specialfærdighed",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Andel af træningen, der går til specialfærdigheden oven i programmet. TM oplyser intet tal, så det er et gæt, som prognosen bruger.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Andel af træningen, der går til specialfærdigheden oven i programmet, indtil dens færdighedsgruppe når loftet. TM oplyser intet tal; standardværdien er målt på ugentlig færdighedshistorik.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Specialet ({specName}) trænes en smule ekstra; TM oplyser intet tal, så {v} % af træningen antages.",
  "Default: {shown}": "Standard: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Prikker er værd 10, 7, 6 og 2 — 2 i hver gruppe bevarer det fulde beløb ({MAX_TOTAL}); standardprogrammer {STANDARD_TOTAL}",
@@ -7095,5 +7096,9 @@
  "potential": "potentiale",
  "Show the scouted potential (1–20) of every player": "Vis hver spillers spejdede potentiale (1–20)",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "De 14 spillere med det højeste spejdede potentiale spiller. De 11 med den bedste vurdering på banen starter, i den formation der passer dem; de sidste 3 kommer ind for en spiller fra deres egen kæde, den svageste til sidst. Skadede spillere og spillere i karantæne samt grænsen på 5 udlændinge respekteres.",
- "Position changes": "Positionsskift"
+ "Position changes": "Positionsskift",
+ "median": "median",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Et loft er ikke ét præcist tal: grænsen for hver færdighedsgruppe ligger et sted i intervallet for sit niveau. Dette er det laveste og det højeste resultat på tværs af alle kombinationer af grænser, samt medianen.",
+ "Range by peak limits": "Interval ud fra lofter"
 }

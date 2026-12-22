@@ -5171,7 +5171,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "L'éclosion a commencé à l'âge de {start} ({source}), se termine à {end}.00 — dans {left} semaines.",
  "Bloom starts at {v}": "L'éclosion commence à {v} ans",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Éclosion inconnue (aucun rapport de recruteur exploitable): le TI est extrapolé sans éclosion.",
- "Bloom unknown, assumed over (age 23+).": "Éclosion inconnue, supposée terminée (âge 23+).",
+ "Bloom unknown, assumed over (age 25+).": "Éclosion inconnue, supposée terminée (âge 25+).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Éclosion inconnue: elle est terminée, ou une éclosion tardive est encore en cours.",
  "End of next season": "Fin de la saison prochaine",
  "End of this season": "Fin de cette saison",
  "Future": "Futur",
@@ -6507,7 +6508,7 @@
  "of 102": "sur 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Quantité d'entraînement des programmes standard; un programme personnalisé équilibré vaut 102. TM l'a fait passer de 96 à 100 en février 2013, bien que son guide de l'utilisateur indique toujours 96.",
  "Specialty skill extra": "Bonus de la compétence de spécialité",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Part de l'entraînement qui va à la compétence de spécialité en plus du programme. TM ne donne aucun chiffre, c'est donc une hypothèse utilisée par la prévision.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Part de l'entraînement qui va à la compétence de spécialité en plus du programme, jusqu'à ce que son groupe de compétences atteigne le plafond. TM ne donne aucun chiffre; la valeur par défaut a été mesurée sur l'historique hebdomadaire des compétences.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "La spécialité ({specName}) est un peu plus entraînée; TM ne donne aucun chiffre, on suppose donc {v} % de l'entraînement.",
  "Default: {shown}": "Par défaut: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Les points valent 10, 7, 6 et 2 — 2 dans chaque groupe conserve le total complet ({MAX_TOTAL}); programmes standard {STANDARD_TOTAL}",
@@ -7179,5 +7180,9 @@
  "potential": "potentiel",
  "Show the scouted potential (1–20) of every player": "Afficher le potentiel de chaque joueur d'après les recruteurs (1–20)",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "Les 14 joueurs au plus fort potentiel d'après les recruteurs jouent. Les 11 les mieux notés sur le terrain commencent, dans le dispositif qui leur convient ; les 3 autres entrent à la place d'un joueur de leur ligne, le plus faible en dernier. Les blessés, les suspendus et la limite de 5 étrangers sont respectés.",
- "Position changes": "Changements de poste"
+ "Position changes": "Changements de poste",
+ "median": "médiane",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Un plafond n'est pas un nombre exact: la limite de chaque groupe de compétences se situe quelque part dans la plage de son niveau. Voici le résultat le plus bas et le plus haut sur toutes les combinaisons de limites, ainsi que la médiane.",
+ "Range by peak limits": "Plage selon les plafonds"
 }

@@ -5156,7 +5156,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "Gelişim atılımı şu yaşta başladı: {start} ({source}), {end}.00 yaşında bitiyor — {left} hafta sonra.",
  "Bloom starts at {v}": "Gelişim atılımı şu yaşta başlar: {v}",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Gelişim atılımı bilinmiyor (kullanılabilir gözlemci raporu yok): TI atılım olmadan tahmin edilir.",
- "Bloom unknown, assumed over (age 23+).": "Gelişim atılımı bilinmiyor, sona erdiği varsayılır (23+ yaş).",
+ "Bloom unknown, assumed over (age 25+).": "Gelişim atılımı bilinmiyor, sona erdiği varsayılır (25+ yaş).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Gelişim atılımı bilinmiyor: ya sona erdi ya da geç bir atılım hâlâ sürüyor.",
  "End of next season": "Gelecek sezonun sonu",
  "End of this season": "Bu sezonun sonu",
  "Future": "Gelecek",
@@ -6474,7 +6475,7 @@
  "of 102": "/ 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Standart programların antrenman miktarı; dengeli bir özel program 102'dir. TM bunu Şubat 2013'te 96'dan 100'e çıkardı, ancak kullanım kılavuzu hâlâ 96 diyor.",
  "Specialty skill extra": "Uzmanlık yeteneği ek payı",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Programa ek olarak uzmanlık yeteneğine giden antrenman payı. TM bir sayı vermiyor, bu yüzden bu, tahminin kullandığı bir varsayımdır.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Programa ek olarak uzmanlık yeteneğine giden antrenman payı; yetenek grubu tavana ulaşana kadar geçerlidir. TM bir sayı vermiyor; varsayılan değer haftalık yetenek geçmişinden ölçüldü.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Uzmanlık ({specName}) biraz fazladan çalıştırılır; TM bir sayı vermiyor, bu yüzden varsayılan antrenman payı: {v} %.",
  "Default: {shown}": "Varsayılan: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Noktalar 10, 7, 6 ve 2 değerindedir — her grupta 2 tam miktarı korur ({MAX_TOTAL}); standart programlar {STANDARD_TOTAL}",
@@ -7137,5 +7138,9 @@
  "potential": "potansiyel",
  "Show the scouted potential (1–20) of every player": "Her oyuncunun gözlemci potansiyelini göster (1–20)",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "Gözlemcilere göre potansiyeli en yüksek 14 oyuncu oynar. Sahada en iyi reytinge sahip 11 oyuncu, kendilerine uygun dizilişte başlar; diğer 3 oyuncu kendi hattındaki bir oyuncunun yerine girer, en zayıf olan en son. Sakat ve cezalı oyuncular ile 5 yabancı sınırı dikkate alınır.",
- "Position changes": "Pozisyon değişiklikleri"
+ "Position changes": "Pozisyon değişiklikleri",
+ "median": "medyan",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Tavan tek bir kesin sayı değildir: her yetenek grubunun sınırı, seviyesinin aralığında bir yerdedir. Bu, tüm sınır kombinasyonlarındaki en düşük ve en yüksek sonuç ile medyandır.",
+ "Range by peak limits": "Tavanlara göre aralık"
 }

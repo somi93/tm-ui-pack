@@ -5156,7 +5156,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "Η άνθηση ξεκίνησε στα {start} ({source}), τελειώνει στα {end}.00 — σε {left} εβδομάδες.",
  "Bloom starts at {v}": "Η άνθηση ξεκινά στα {v}",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Άγνωστη άνθηση (δεν υπάρχει αξιοποιήσιμη αναφορά σκάουτ): το TI προβάλλεται χωρίς άνθηση.",
- "Bloom unknown, assumed over (age 23+).": "Άγνωστη άνθηση, θεωρείται ότι έχει τελειώσει (ηλικία 23+).",
+ "Bloom unknown, assumed over (age 25+).": "Άγνωστη άνθηση, θεωρείται ότι έχει τελειώσει (ηλικία 25+).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Άγνωστη άνθηση: έχει τελειώσει ή μια όψιμη άνθηση συνεχίζεται ακόμα.",
  "End of next season": "Τέλος της επόμενης σεζόν",
  "End of this season": "Τέλος αυτής της σεζόν",
  "Future": "Μέλλον",
@@ -6474,7 +6475,7 @@
  "of 102": "από 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Ποσότητα προπόνησης των τυπικών προγραμμάτων. Ένα ισορροπημένο προσαρμοσμένο πρόγραμμα είναι 102. Το TM την ανέβασε από 96 σε 100 τον Φεβρουάριο του 2013, αν και ο οδηγός χρήστη του εξακολουθεί να αναφέρει 96.",
  "Specialty skill extra": "Μπόνους ικανότητας ειδικότητας",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Το μερίδιο της προπόνησης που πηγαίνει στην ικανότητα ειδικότητας επιπλέον του προγράμματος. Το TM δεν δίνει αριθμό, οπότε πρόκειται για παραδοχή που χρησιμοποιεί η πρόβλεψη.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Το μερίδιο της προπόνησης που πηγαίνει στην ικανότητα ειδικότητας επιπλέον του προγράμματος, μέχρι η ομάδα ικανοτήτων της να φτάσει στο όριο. Το TM δεν δίνει αριθμό. Η προεπιλεγμένη τιμή μετρήθηκε στο εβδομαδιαίο ιστορικό ικανοτήτων.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Η ειδικότητα ({specName}) προπονείται λίγο παραπάνω. Το TM δεν δίνει αριθμό, οπότε θεωρείται ότι πηγαίνει σε αυτήν το {v} % της προπόνησης.",
  "Default: {shown}": "Προεπιλογή: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Οι κουκκίδες αξίζουν 10, 7, 6 και 2 — με 2 σε κάθε κατηγορία διατηρείται το πλήρες ποσό ({MAX_TOTAL}). Τυπικά προγράμματα: {STANDARD_TOTAL}",
@@ -7137,5 +7138,9 @@
  "potential": "δυναμικό",
  "Show the scouted potential (1–20) of every player": "Εμφάνιση του δυναμικού κατά τους σκάουτ (1–20) κάθε παίκτη",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "Παίζουν οι 14 παίκτες με το υψηλότερο δυναμικό κατά τους σκάουτ. Οι 11 με το καλύτερο ράτινγκ στη θέση όπου παίζουν ξεκινούν, στο σύστημα που τους ταιριάζει, ενώ οι άλλοι 3 μπαίνουν στη θέση παίκτη της γραμμής τους, ο πιο αδύναμος τελευταίος. Λαμβάνονται υπόψη οι τραυματίες, οι τιμωρημένοι και το όριο των 5 ξένων.",
- "Position changes": "Αλλαγές θέσης"
+ "Position changes": "Αλλαγές θέσης",
+ "median": "διάμεσος",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Το όριο δεν είναι ένας ακριβής αριθμός: για κάθε ομάδα ικανοτήτων βρίσκεται κάπου μέσα στο εύρος του επιπέδου της. Αυτό είναι το χαμηλότερο και το υψηλότερο αποτέλεσμα από όλους τους συνδυασμούς ορίων, καθώς και η διάμεσος.",
+ "Range by peak limits": "Εύρος ανάλογα με τα όρια"
 }

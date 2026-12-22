@@ -5336,7 +5336,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "Procvat je počeo sa {start} ({source}), završava se sa {end}.00 — za {left} nedelja.",
  "Bloom starts at {v}": "Procvat počinje sa {v}",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Procvat nije poznat (nema upotrebljivog izveštaja skauta): TI se produžava bez procvata.",
- "Bloom unknown, assumed over (age 23+).": "Procvat nije poznat, pretpostavlja se da je završen (23+ godine).",
+ "Bloom unknown, assumed over (age 25+).": "Procvat nije poznat, pretpostavlja se da je završen (25+ godine).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Procvat nije poznat: završen je, ili kasni procvat još traje.",
  "End of next season": "Kraj sledeće sezone",
  "End of this season": "Kraj ove sezone",
  "Future": "Budućnost",
@@ -6625,7 +6626,7 @@
  "of 102": "od 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Količina treninga standardnih programa; ravnomeran custom program je 102. TM ju je u februaru 2013. podigao sa 96 na 100, mada njegovo uputstvo još piše 96.",
  "Specialty skill extra": "Dodatak za specijalnost",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Deo treninga koji ide specijalnoj veštini preko programa. TM ne daje broj, pa je ovo pretpostavka koju koristi prognoza.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Deo treninga koji ide specijalnoj veštini preko programa, dok njena grupa veština ne stigne do pika. TM ne daje broj; podrazumevana vrednost je izmerena na nedeljnoj istoriji veština.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Specijalnost ({specName}) se trenira malo više; TM ne daje broj, pa se pretpostavlja {v} % treninga.",
  "Default: {shown}": "Podrazumevano: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Tačke vrede 10, 7, 6 i 2 — po 2 u svakoj grupi daju pun iznos ({MAX_TOTAL}); standardni programi {STANDARD_TOTAL}",
@@ -7297,5 +7298,9 @@
  "potential": "potencijal",
  "Show the scouted potential (1–20) of every player": "Prikaži potencijal svakog igrača po skautima (1–20)",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "Igra 14 igrača sa najvišim potencijalom po skautima. Počinje 11 sa najboljom ocenom na terenu, u formaciji koja im odgovara; ostala 3 ulaze umesto igrača iz svoje linije, najslabiji poslednji. Uzimaju se u obzir povređeni i suspendovani igrači i ograničenje od 5 stranaca.",
- "Position changes": "Premeštanja"
+ "Position changes": "Premeštanja",
+ "median": "medijana",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Pik nije jedan tačan broj: granica svake grupe veština leži negde u rasponu svog nivoa. Ovo su najniži i najviši ishod kroz sve kombinacije granica, i medijana.",
+ "Range by peak limits": "Raspon po granicama pikova"
 }

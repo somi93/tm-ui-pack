@@ -5159,7 +5159,8 @@
  "Bloom started at {start} ({source}), over at {end}.00 — in {left} weeks.": "Der Entwicklungsschub begann mit {start} ({source}), endet mit {end}.00 — in {left} Wochen.",
  "Bloom starts at {v}": "Entwicklungsschub beginnt mit {v}",
  "Bloom unknown (no usable scout report): TI is extrapolated without a bloom.": "Entwicklungsschub unbekannt (kein verwertbarer Scoutbericht): TI wird ohne Entwicklungsschub hochgerechnet.",
- "Bloom unknown, assumed over (age 23+).": "Entwicklungsschub unbekannt, als beendet angenommen (Alter 23+).",
+ "Bloom unknown, assumed over (age 25+).": "Entwicklungsschub unbekannt, als beendet angenommen (Alter 25+).",
+ "Bloom unknown: it is over, or a late bloom is still running.": "Entwicklungsschub unbekannt: Er ist vorbei, oder ein später Entwicklungsschub läuft noch.",
  "End of next season": "Ende der nächsten Saison",
  "End of this season": "Ende dieser Saison",
  "Future": "Zukunft",
@@ -6450,7 +6451,7 @@
  "of 102": "von 102",
  "Training amount of the standard programmes; a balanced custom programme is 102. TM raised it from 96 to 100 in February 2013, though its user guide still says 96.": "Trainingsmenge der Standardprogramme; ein ausgewogenes eigenes Programm hat 102. TM hat sie im Februar 2013 von 96 auf 100 erhöht, obwohl in der Anleitung noch 96 steht.",
  "Specialty skill extra": "Zusatz für Spezialfähigkeit",
- "Share of the training that goes to the specialty skill on top of the programme. TM gives no number, so this is an assumption used by the forecast.": "Anteil des Trainings, der zusätzlich zum Programm in die Spezialfähigkeit fließt. TM nennt keine Zahl, daher ist das eine Annahme der Prognose.",
+ "Share of the training that goes to the specialty skill on top of the programme, until its skill group reaches the peak. TM gives no number; the default was measured on weekly skill history.": "Anteil des Trainings, der zusätzlich zum Programm in die Spezialfähigkeit fließt, bis ihre Fähigkeitsgruppe die Obergrenze erreicht. TM nennt keine Zahl; der Standardwert wurde am wöchentlichen Verlauf der Fähigkeiten gemessen.",
  "Specialty ({specName}) is trained a little extra; TM gives no number, so {v} % of the training is assumed.": "Die Spezialisierung ({specName}) wird etwas mehr trainiert; TM nennt keine Zahl, daher werden {v} % des Trainings angenommen.",
  "Default: {shown}": "Standard: {shown}",
  "Dots are worth 10, 7, 6 and 2 — 2 in every group keeps the full amount ({MAX_TOTAL}); standard programmes {STANDARD_TOTAL}": "Punkte sind 10, 7, 6 und 2 wert — 2 in jeder Gruppe behält die volle Menge ({MAX_TOTAL}); Standardprogramme {STANDARD_TOTAL}",
@@ -7113,5 +7114,9 @@
  "potential": "Potenzial",
  "Show the scouted potential (1–20) of every player": "Gescoutetes Potenzial jedes Spielers anzeigen (1–20)",
  "The 14 players with the highest scouted potential play. The 11 with the best rating on the field start, in the formation that suits them; the other 3 come on for a player of their line, the weakest last. Injured and suspended players and the limit of 5 foreigners are respected.": "Die 14 Spieler mit dem höchsten gescouteten Potenzial spielen. Die 11 mit der besten Bewertung auf dem Platz beginnen, in der Formation, die zu ihnen passt; die anderen 3 kommen für einen Spieler ihrer Reihe ins Spiel, der schwächste zuletzt. Verletzte und gesperrte Spieler sowie das Limit von 5 Ausländern werden beachtet.",
- "Position changes": "Positionswechsel"
+ "Position changes": "Positionswechsel",
+ "median": "Median",
+ "REC {code}": "REC {code}",
+ "A peak is not one exact number: the limit of each skill group lies somewhere in a range for its level. This is the lowest and the highest result over every combination of limits, and the median.": "Eine Obergrenze ist keine exakte Zahl: Die Grenze jeder Fähigkeitsgruppe liegt irgendwo im Bereich ihrer Stufe. Das ist das niedrigste und das höchste Ergebnis über alle Kombinationen von Grenzen sowie der Median.",
+ "Range by peak limits": "Spanne je nach Obergrenzen"
 }
